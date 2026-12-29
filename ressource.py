@@ -1,0 +1,11 @@
+class Ressource:
+    def __init__(self, nom: str):
+        self.nom = nom
+        print(f"[INIT] Création de la ressource '{nom}'")
+
+    def __del__(self):
+        # La destruction peut être différée par Python.
+        print(f"[DEL] Destruction de la ressource '{self.nom}'")
+
+    def utiliser(self):
+        print(f"[USE] Utilisation de '{self.nom}'")
